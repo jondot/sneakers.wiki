@@ -48,7 +48,6 @@ You can signal back what you've decided to do about a specific work item.
 A worker can also publish messages. This enables a workflow-like situation where a worker may finish its unit of work and declare a new work item to a different queue of a friend worker.
 
 ```ruby
-
 class TitleScraper
   include Sneakers::Worker
   from_queue 'downloads'
@@ -60,3 +59,4 @@ class TitleScraper
     ack!
   end
 end
+```
