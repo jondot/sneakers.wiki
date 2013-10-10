@@ -1,4 +1,4 @@
-# Auto Scaling
+
 
 Sneakers provides auto-scaling capabilities.
 
