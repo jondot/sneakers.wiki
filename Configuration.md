@@ -90,4 +90,4 @@ end
 
 The familiar before/after fork blocks are used to disconnect any suspected shared-resources such as TCP connections, databases, etc. much similar to anything you've already seen with ActiveRecord, Redis, Unicorn, or any forking testing framework such as Spork.
 
-Next, is the `workers 2` definition. In order to scale workers up, for example, you can edit this file into `workers 4` and signal Sneakers to auto-scale. More on this within the [Auto Scaling] wiki doc.
+Next, is the `workers 2` definition. In order to scale workers up, for example, you can edit this file into `workers 4` and signal Sneakers to auto-scale. More on this within the [[Auto Scaling]] wiki doc.
