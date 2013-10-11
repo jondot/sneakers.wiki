@@ -1,5 +1,3 @@
-# Configuration
-
 You have a 2-level configuration hierarchy in Sneakers. Global, and local, or if you want - Sneakers and Worker. This kind of configuration is decided and set offline, and set once.
 
 In addition we have *auto-scaling* configuration done via file, which is dynamic and can be reloaded on the fly.
