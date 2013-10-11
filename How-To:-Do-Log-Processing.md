@@ -112,7 +112,7 @@ Soon you'll see this at your Redis end:
 
 Let's use the `logging_metrics` provider just for the sake of fun of seeing the metrics as they happen.
 
-```
+```ruby
 # boot.rb
 require 'sneakers'
 require 'redis'
