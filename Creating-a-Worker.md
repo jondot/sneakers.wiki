@@ -31,6 +31,9 @@ Declaring a queue is simply done with `from_queue`. What you won't see here is t
 #### Message
 A work unit, or message, will be what ever you pushed to the queue.
 
+A good idea would be to push serialized JSON. This will allow you the flexibility of moving away from Sneakers (gasp!) if you chose to.
+
+
 #### Job control
 You can signal back what you've decided to do about a specific work item. 
 * ack! - signal back to RabbitMQ that this is really done. Take the item off the queue forever.
