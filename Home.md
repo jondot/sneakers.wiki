@@ -1,4 +1,4 @@
-Sneakers is a background-job processing framework based on RabbitMQ.
+Sneakers is a high-performance background-job processing framework based on RabbitMQ.
 
 It uses a hybrid process-thread model where many processes are spawned (like Unicorn) and many threads are used per process (like Puma), so all your cores max out and you have best of both worlds.
 
