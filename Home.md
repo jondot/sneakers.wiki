@@ -1,4 +1,4 @@
-You can either go to [[Pages]] or follow this golden path:
+You can either go and explore [[https://github.com/jondot/sneakers/wiki/_pages]] or follow this golden path:
 
 
 * [[Performance]] for the immediate eyecandy
