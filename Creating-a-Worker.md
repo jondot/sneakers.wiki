@@ -36,14 +36,14 @@ A good idea would be to push serialized JSON. This will allow you the flexibilit
 
 #### Job control
 You can signal back what you've decided to do about a specific work item. 
-* ack! - signal back to RabbitMQ that this is really done. Take the item off the queue forever.
-* nack! - signal back that this message yielded an unsuccessful job. RabbitMQ will take care of reinserting it back to the queue.
-* reject! - special feedback that indicates the message should move to a different queue or dead-letter-box. This is reserved.
+* `ack!` - signal back to RabbitMQ that this is really done. Take the item off the queue forever.
+* `nack!` - signal back that this message yielded an unsuccessful job. RabbitMQ will take care of reinserting it back to the queue.
+* `reject!` - special feedback that indicates the message should move to a different queue or dead-letter-box. This is reserved.
 
 #### Concerns
 
 * Logging - assume `logger` exists within your `work` body.
-* Metrics - assume `metrics.#increment` and `metrics#timing(&block)` exist in your `work` body.
+* Metrics - assume `metrics#increment` and `metrics#timing(&block)` exist in your `work` body.
 * Trace - you can say `worker_trace "my msg"` in order to get a highly detailed log message which includes thread ID, worker ID, and more fine-grained detail which will help you debug problems should they arise.
 
 #### Workflow
