@@ -5,6 +5,7 @@ It uses a hybrid process-thread model where many processes are spawned (like Uni
 
 You can either go and explore [[https://github.com/jondot/sneakers/wiki/_pages]] or follow this golden path:
 
+### Quick start
 
 * [[Performance]] for the immediate eyecandy
 * [[How To: Do Log Processing]] will give you a general feel of the system
@@ -12,11 +13,15 @@ You can either go and explore [[https://github.com/jondot/sneakers/wiki/_pages]]
 * [[How To: Scrape Web Pages]] will connect the I/O bound story for you
 * [[Configuration]] for the curious
 
+### Production
+
 By now you are probably wondering how to handle production.
 
 * [[Failures]] will prepare you to the cruel world of background jobs
 * [[How To: Rails Background Jobs]] for those of you wanting to integrate into Rails, or
 * [[How To: Sinatra Background Jobs]] for Sinatra people.
+
+### Technicals
 
 And for some more technicalities (or performance), 
 
