@@ -1,5 +1,6 @@
 Lets survey a few scenarios. Given a message, what can you do with it?
-Important - you should really check out [[Messaging Pitfalls]] after this.
+
+*By the way* - you should really check out [[Messaging Pitfalls]] after this.
 
 * If it leads to a job well done, you can `acknowledge` it so that the broker can know it can safely remove it from the queue.
 * If the job errored, you can `reject` it. The broker can then either discard it or direct it to a dead-letter box; with RabbitMQ this is called a Dead-Letter-Exchange, or a DLX. You can configure what happens when you reject and where it goes - [read more here](http://www.rabbitmq.com/dlx.html).
