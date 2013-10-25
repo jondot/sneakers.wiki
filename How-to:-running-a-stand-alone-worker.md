@@ -46,7 +46,7 @@ $ tree .
 
 Let's set up a Gemfile
 
-```
+```ruby
 # Gemfile
 source 'https://rubygems.org'
 
