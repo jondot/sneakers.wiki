@@ -28,7 +28,7 @@ Given that `perfix` and `postfix` are yours to set at the `statsd` level unrelat
 
 Right now 3 kinds are baked in, and are configurable to your liking:
 
-* NullMetrics - good when you don't really want metrics, or are doing it custom on your own in the worker body
-* StatsdMetrics - good for production use
-* LogMetrics - useful to see metrics as they happen as part of logging
+* `NullMetrics` - good when you don't really want metrics, or are doing it custom on your own in the worker body
+* `StatsdMetrics` - good for production use
+* `LogMetrics` - useful to see metrics as they happen as part of logging
 
