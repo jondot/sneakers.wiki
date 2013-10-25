@@ -16,15 +16,15 @@ Nor could I allow the single-point-of-failure that being Redis, which isn't real
 
 Compared to Sidekiq, I needed 
 
-* A great-performing framework limited only by broker speed - at least 1000req/s acknowledged and persisted on EC2-Large (Sneakers does more than that).
+* A great-performing framework limited only by broker speed - at least 1000req/s acknowledged and persisted on EC2-Large (Sneakers does more than that), and
 * That would use all cores
 * A highly available processing framework (here we have same guarantees as RabbitMQ offers, which is great)
-* It should use a ruby that doesn't care about content of gems and can run C-extensions. MRI.
-* Something that would not expose the whole guts of AMQP at me, but *just-enough* from it.
-* A familiar DSL/API that also supports advanced messaging semantics such as *reject, requeue, acknowledge, etc*
+* A familiar DSL/API that also supports advanced messaging semantics such as *reject, requeue, acknowledge, etc*, and
+* That would not expose the whole guts of AMQP at me, but *just-enough* from it.
 
 And irrelevant of the comparison to Sidekiq or *any other* background processing framework I needed
 
+* It should use a ruby that doesn't care about content of gems and can run C-extensions. MRI.
 * A production-ready package that holds all of these togather
 * Metrics and logging baked in
 * Convenient deployment, maintenance and supervision story
