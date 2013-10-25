@@ -12,12 +12,15 @@ You can either go and explore [[https://github.com/jondot/sneakers/wiki/_pages]]
 * [[Creating a Worker]] a little bit of a dive
 * [[How To: Scrape Web Pages]] will connect the I/O bound story for you
 * [[Configuration]] for the curious
+* [[RabbitMQ]] various free and non-free SaaS providers.
+
 
 ### Production
 
 By now you are probably wondering how to handle production.
 
 * [[Failures]] will prepare you to the cruel world of background jobs
+* [[How To: Running a stand-alone worker]] shows a modular architecture for your workers, using Foreman
 * [[How To: Rails Background Jobs]] for those of you wanting to integrate into Rails, or
 * [[How To: Sinatra Background Jobs]] for Sinatra people.
 
