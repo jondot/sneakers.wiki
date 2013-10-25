@@ -1,8 +1,8 @@
 Sometimes, holding your worker in a file in some folder called `workers` or some miserable place under `lib/workers` might not be enough.
 
-Sometimes you want to give your worker its own repository, or project. You want it to be maintained as a product or by a separate team. And you want it to be able to be modular, with nice and clean project layout.
+Sometimes you want to give your worker its own repository, or project. You want it to be maintained as a product or by a separate team. And you want it to be able to be modular, with a nice and clean project layout.
 
-In this case, here's how to make it Sneakers-enabled
+In this case, here's how I would do it, and how to make it Sneakers-enabled
 
 ## Project Layout
 
