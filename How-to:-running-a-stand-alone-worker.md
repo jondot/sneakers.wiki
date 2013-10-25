@@ -93,7 +93,7 @@ Sneakers.logger.level = Logger::INFO
 r = Sneakers::Runner.new([ Myworker ])
 r.run
 ```
-Not that we configure logging to STDOUT, and we are *not* daemonizing (which means we're losing auto-scaling but whatever; when a worker is temporarily down due to restart we just have more messages in the queue!).
+Note that we configure logging to STDOUT, and we are *not* daemonizing (which means we're losing auto-scaling but whatever; when a worker is temporarily down due to restart we just have more messages in the queue!).
 
 This mode is useful for running under Foreman, which when exporting to `init.d` or my favorite - `upstart`, will take care of log aggregation, daemonizing, and supervision.
 
