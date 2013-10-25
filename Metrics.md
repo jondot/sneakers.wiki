@@ -4,7 +4,7 @@ There are some obvious but not so obvious questions you want to answer once you 
 * How big are the messages
 * How is the message handling looking? how many errors? rejects? accepts? requeues?
 
-It's a pity to redo these every time again, and Sneakers will do it automatically for you in an opinionated way
+It's a pity to redo these every time again, and Sneakers will do it automatically for you in an opinionated (that's a nice thing) way
 
 ## Sneakers::Metrics
 
