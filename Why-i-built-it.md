@@ -25,7 +25,7 @@ Compared to Sidekiq, I needed
 And irrelevant of the comparison to Sidekiq or *any other* background processing framework I needed
 
 * It should use a ruby that doesn't care about content of gems and can run C-extensions. MRI.
-* A production-ready package that holds all of these togather
+* A production-ready package that holds all of these together allowing me to be as lazy as possible
 * Metrics and logging baked in
 * Convenient deployment, maintenance and supervision story
 
