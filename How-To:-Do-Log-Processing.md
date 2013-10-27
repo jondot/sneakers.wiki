@@ -37,7 +37,9 @@ sneakers work Processor --require boot.rb --front
 
 We just told Sneakers to spawn a worker named `Processor`, but first `--require` a file that we dedicate to setting up environment, including workers and what-not.
 
-For simplicity, we also told Sneakers to *not* daemonize and work at the `--front`. In general I don't tend to daemonize unless I must, because it tends to make things fail less obviously. Instead I run processes at the front and I let the operating system daemonize them for me with Upstart, init.d, runit, systemd, or what have you. I also like to run workers in their own shell and project, see [[How To: Running a stand-alone worker]] when you're ready. Not make a spoiler of it, but it presents a clean and modular worker project layout and how to run and maintain a worker cluster with Foreman.
+For simplicity, we also told Sneakers to *not* daemonize and work at the `--front`. In general I don't tend to daemonize processes unless I must, it tends to make things fail less obviously. Instead, I run processes at the front and I let the operating system daemonize them for me with Upstart, init.d, runit, systemd, or what have you. 
+
+I also like to run workers in their own shell and project, see [[How To: Running a stand-alone worker]] when you're ready. Not make a spoiler of it, but it presents a clean and modular worker project layout and how to run and maintain a worker cluster with Foreman.
 
 If you go to your RabbitMQ admin now, you'll see a new queue named `logs` was created. Push a couple messages, and this is the output you should see at your terminal.
 
