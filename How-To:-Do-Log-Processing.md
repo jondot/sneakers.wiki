@@ -32,12 +32,13 @@ end
 Let's test it out quickly from the command line:
 
 ```bash
-sneakers work Processor --require boot.rb --front
+sneakers work Processor --require boot.rb
 ```
 
 We just told Sneakers to spawn a worker named `Processor`, but first `--require` a file that we dedicate to setting up environment, including workers and what-not.
 
-For simplicity, we also told Sneakers to *not* daemonize and work at the `--front`. In general I don't tend to daemonize processes unless I must, it tends to make things fail less obviously. Instead, I run processes at the front and I let the operating system daemonize them for me with Upstart, init.d, runit, systemd, or what have you. 
+For simplicity, we also told Sneakers to *not* daemonize because we did
+not use `--daemonize`. In general I don't tend to daemonize processes unless I must, it tends to make things fail less obviously. Instead, I run processes at the front and I let the operating system daemonize them for me with Upstart, init.d, runit, systemd, or what have you. 
 
 I also like to run workers in their own shell and project, see [[How To: Running a stand-alone worker]] when you're ready. Not to make a spoiler of it, but it presents a clean and modular worker project and how to run and maintain a worker as a first-class citizen.
 
@@ -134,6 +135,7 @@ Now push a message again and you'll see:
 Which increments start + end, and times the work unit.
 
 ## Finale
-This is it for now. You've seen how to interactively build and tweak a worker. If you drop the `--front` flag, you'll have a production-ready processor, spitting logs into `sneakers.log` by default.
+This is it for now. You've seen how to interactively build and tweak a
+worker. If you use the `--daemonize` flag, you'll have a production-ready processor, spitting logs into `sneakers.log` by default.
 
 In production, you can also use the `StatsdMetrics` module in order to ship metrics to a production Statsd server.
