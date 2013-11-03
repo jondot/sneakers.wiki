@@ -1,6 +1,6 @@
 Truth is, I've already built an awesome background processing framework specifically on JRuby, called [frenzy_bunnies](https://github.com/jondot/frenzy_bunnies). 
 
-It uses the top-notch Java RabbitMQ driver, and it drills down to "bare-metal" Java for performance which made it rock-solid in production for the last 1.5 years, processing millions of I/O and computationally intensive jobs. All under negligible CPU and memory usage (~200MB when most busy).
+It uses the top-notch Java RabbitMQ driver (wrapped by the JRuby library HotBunnies), and it drills down to "bare-metal" Java for performance which made it rock-solid in production for the last 1.5 years, processing millions of I/O and computationally intensive jobs. All under negligible CPU and memory usage (~200MB when most busy).
 
 It's been running in production, requires zero-maintenance. If you're on JRuby, you can use it and stop here :)
 
