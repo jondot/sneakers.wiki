@@ -1,6 +1,5 @@
 
-
-Sneakers provides auto-scaling capabilities.
+Sneakers provides auto-scaling capabilities that consists of dynamically adding or removing processes (unix processes) from the process supervisor.
 
 ## Connection Pools
 
