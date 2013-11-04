@@ -1,4 +1,3 @@
-# Failures
 
 Background processing calls a special treatment for failures.
 
