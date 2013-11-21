@@ -11,6 +11,22 @@ Sneakers.configure :key => value, :otherkey => othervalue
 ```
 All of the following keys are available, for convenience divided into 2 categories: `daemon` and `worker`. The defaults are pretty good so feel free to just leave as-is.
 
+
+### AMQP
+Connection configuration is made through `Sneakers.configure`. Here is the default config:
+
+```ruby
+Sneakers.configure  :heartbeat => 2,
+                    :amqp => 'amqp://guest:guest@localhost:5672',
+                    :vhost => '/',
+                    :exchange => 'sneakers',
+                    :exchange_type => :direct
+                    # more configuration options...
+```
+
+
+
+
 ### Daemon
 
 Controls how the Sneakers daemon behaves.
