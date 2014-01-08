@@ -11,6 +11,7 @@ You can either go and explore [[https://github.com/jondot/sneakers/wiki/_pages]]
 * [[Why I built it]] and what kind of problems Sneakers solve as opposed to other existing frameworks
 * [[How To: Do Log Processing]] will give you a general feel of the system
 * [[Creating a Worker]] a little bit of a dive
+* [[Publishing Messages]] our take on publishing
 * [[How To: Scrape Web Pages]] will connect the I/O bound story for you
 * [[Configuration]] for the curious
 * [[RabbitMQ]] various free and non-free SaaS providers.
