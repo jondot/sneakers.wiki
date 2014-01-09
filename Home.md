@@ -13,6 +13,7 @@ You can either go and explore [[https://github.com/jondot/sneakers/wiki/_pages]]
 * [[Creating a Worker]] a little bit of a dive
 * [[Publishing Messages]] our take on publishing
 * [[How To: Scrape Web Pages]] will connect the I/O bound story for you
+* [[Where is the UI?]] answers the immediate need for eyecandy
 * [[Configuration]] for the curious
 * [[RabbitMQ]] various free and non-free SaaS providers.
 
