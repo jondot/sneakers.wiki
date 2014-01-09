@@ -1,6 +1,6 @@
 After completing the Sneakers core around a half a year ago, I immediately set to build a UI at least as fancy as Resque or Sidekiq's.
 
-When I finished planning it, I realized there's a hidden advantage into using RabbitMQ - the UI i just planned already exists.
+When I finished planning it, I realized there's a hidden advantage into using RabbitMQ - the UI I just planned already exists.
 
 ## RabbitMQ Management Plugin
 
