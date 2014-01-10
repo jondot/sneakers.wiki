@@ -7,8 +7,8 @@ You can either go and explore [[https://github.com/jondot/sneakers/wiki/_pages]]
 
 ### Quick start
 
-* [[Performance]] for the immediate eyecandy
 * [[Why I built it]] and what kind of problems Sneakers solve as opposed to other existing frameworks
+* [[Performance]] for the immediate eyecandy
 * [[How To: Do Log Processing]] will give you a general feel of the system
 * [[Creating a Worker]] a little bit of a dive
 * [[Publishing Messages]] our take on publishing
