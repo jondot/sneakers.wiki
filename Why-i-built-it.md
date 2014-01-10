@@ -8,13 +8,13 @@ It's been running in production, requires zero-maintenance. If you're on JRuby, 
 
 Then came a project where I needed really good velocity, to appeal to non-JRuby/Java devs, and to have really good performance. This time, I also didn't have the luxury of finding replacements in JRuby-land for gems using c-extensions should I bump into them.
 
-I really, *really*, wanted to use Sidekiq. Or any wheel that was already invented. But it wouldn't perform well - I couldn't settle for the 600req/s on an EC2-Large (a microbenchmark with empty jobs). 
+I really, *really*, wanted to use Sidekiq. Or any wheel that was already invented. But I was getting held back at 600req/s on an EC2-Large (a microbenchmark with empty jobs) and I felt a good starting point would be to check off that limit. 
 
 Nor could I allow the single-point-of-failure that being Redis, which isn't really suitable for a highly-available background processing framework - I couldn't lose messages (it's worth mentioning that Redis is often my go-to swiss-army knife and you'll have to pry it from my dying corpse).
 
 ## Sneakers
 
-Compared to Sidekiq, I needed 
+Compared to Sidekiq, per my use case, I needed 
 
 * A great-performing framework limited only by broker speed - at least 1000req/s acknowledged and persisted on EC2-Large (Sneakers does more than that), and
 * That would use all cores
