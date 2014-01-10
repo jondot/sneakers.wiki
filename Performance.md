@@ -5,7 +5,7 @@ I'll start by stating the performance goals of Sneakers.
 
 When ever I do not need (2) - I would probably use Sidekiq.
 
-Further, if you do not need (2), for long-running background jobs, there's really no difference between Sneakers and things like Sidekiq, and in my opinion you should keep using Sidekiq as it has an immensely better ecosystem.
+Further, if you do not need (2), for long-running background jobs, there's really no difference between Sneakers and things like Sidekiq, and in my opinion you should keep using Sidekiq as it has an immensely larger ecosystem.
 
 
 
