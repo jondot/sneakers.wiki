@@ -1,8 +1,7 @@
-
 I'll start by stating the performance goals of Sneakers.
 
 1. Be as fast as Sidekiq - my go-to background processing framework, and if possible, faster.
-2. Keep the previous goal, while providing reliability, high-availability, and advanced messaging semantics ([Why i built it?]).
+2. Keep the previous goal, while providing reliability, high-availability, and advanced messaging semantics ([[Why i built it?]]).
 
 When ever I do not need (2) - I would probably use Sidekiq.
 
