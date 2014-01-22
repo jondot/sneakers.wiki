@@ -37,8 +37,8 @@ A good idea would be to push serialized JSON. This will allow you the flexibilit
 #### Job control
 You can signal back what you've decided to do about a specific work item. 
 * `ack!` - signal back to RabbitMQ that this is really done. Take the item off the queue forever.
-* `nack!` - signal back that this message yielded an unsuccessful job. RabbitMQ will take care of reinserting it back to the queue.
-* `reject!` - special feedback that indicates the message should move to a different queue or dead-letter-box. This is reserved.
+* `requeue!` - sends the item back to the top of the queue. Good for timeout failures and temporary failures. This is also a dangerous primitive to use (can create an endless loop) so only use if you're certain that it will eventually resolve.
+* `reject!` - special feedback that indicates the message should move to a different queue or dead-letter-box.
 
 #### Concerns
 
