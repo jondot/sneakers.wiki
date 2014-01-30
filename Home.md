@@ -37,3 +37,7 @@ And for some more technicalities (or performance),
 
 * [[Auto scaling]] will show you a useful Sneakers feature with which you can expand and contract your worker pool.
 * [[Running with Sneakers]] for those of you wanting to integrate a Sneakers runner programmatically.
+
+### Troubleshooting
+
+* [[Eager loading]] in threaded context
