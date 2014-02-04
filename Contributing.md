@@ -21,3 +21,8 @@ Description of the feature, technical pointers and technical direction for imple
 A note about "Until" - this is a date which I think I will be able to implement it myself. If you can do it before the date, please feel free to do so. On other cases "Until" will just be "open".
 
 
+### Even better
+Perhaps after you've pushed a few new features you'd feel you can mentor others? or create new low-hanging-fruit issues for others?  
+Kindness is a universal thing :)
+
+
