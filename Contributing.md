@@ -4,6 +4,8 @@ Many times you'll hear from people "just do it", and then you get lost in someon
 
 I'm offering what sadly I didn't have for myself, many years ago. A guiding hand, and in marking up what I think is good tasks for newcomers.
 
+View the issue list here: https://github.com/jondot/sneakers/issues?labels=low-hanging-fruit&page=1&state=open
+
 ### What I'm Suggesting
 
 I will open issues tagged 'low-hanging-fruit', for newcomers who want to contribute to open source. These will be small, easy tasks that are cool to do and do not take more than 2 hours.
