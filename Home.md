@@ -16,7 +16,7 @@ You can either go and explore [[https://github.com/jondot/sneakers/wiki/_pages]]
 * [[Where is the UI?]] answers the immediate need for eyecandy
 * [[Configuration]] for the curious
 * [[RabbitMQ]] various free and non-free SaaS providers.
-
+* [[Contributing]] is made easy as pie.
 
 ### Production
 
