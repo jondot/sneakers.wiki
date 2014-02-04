@@ -14,7 +14,7 @@ Example format for the issue:
 Until: 6-feb-2014
 Difficulty: 20min
 
-Description of the feature, pointers.
+Description of the feature, technical pointers and technical direction for implementing it.
 ```
 A note about "Until" - this is a date which I think I will be able to implement it myself. If you can do it before the date, please feel free to do so. On other cases "Until" will just be "open".
 
