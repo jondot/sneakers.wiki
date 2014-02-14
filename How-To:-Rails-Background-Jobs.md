@@ -32,16 +32,14 @@ Set up an initializer file, named after the `sneakers` gem.
 ```ruby
 # config/initializers/sneakers.rb
 require 'sneakers'
-Sneakers.configure(:runner_config_file => 'sneakers.conf.rb', :daemonize => true)
+Sneakers.configure( <your connection params, etc> )
 ```
-
-This sets up a `sneakers.conf.rb` file which will exist at the root of your Rails app. You'll only need this if you want to support auto-scaling or have special before/after forks hooks to set up.
 
 ## Starting up
 
-Next you need to export the worker *classes* you want to run, and invoke the Sneakers rake task:
+If you're used to declaring workers on ENV, you need to export the worker *classes* you want to run, and invoke the Sneakers rake task:
 
 ```
 WORKERS=WebScraper rake sneakers:run
 ```
-That's all folks. With the `sneakers-rails` gem only the 'starting up' stage will be relevant. We're accepting pull requests :)
+That's all folks. Hopefully we'll some time implement a `sneakers-rails` gem that does this setup for you. We're accepting pull requests :)
