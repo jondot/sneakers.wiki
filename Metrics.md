@@ -31,4 +31,6 @@ Given that `perfix` and `postfix` are yours to set at the `statsd` level unrelat
 * `StatsdMetrics` - production use with Statsd
 * `NewrelicMetrics` - production use with [NewRelic](http://newrelic.com), contributed by @arielze 
 * `LogMetrics` - useful to see metrics as they happen as part of logging
+* Stackdriver (http://stackdriver.com) https://github.com/jondot/sneakers/issues/21
+
 
