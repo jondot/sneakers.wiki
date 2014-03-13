@@ -17,6 +17,7 @@ You can either go and explore [[https://github.com/jondot/sneakers/wiki/_pages]]
 * [[Configuration]] for the curious
 * [[RabbitMQ]] various free and non-free SaaS providers.
 * [[Contributing]] is made easy as pie.
+* The road to [Sneakers 0.1.x], see how you can migrate from `0.0.x` in a snap.
 
 ### Production
 
