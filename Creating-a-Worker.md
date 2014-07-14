@@ -24,7 +24,7 @@ end
 ### Quick overview
 You should expect composition all over. This is why a sneaker worker is actually mixed in and not derived from. 
 
-In more advanced scenarios you would be able to mix in *components* over a worker into your own worker class - but this may be too soon to discuss.
+In more advanced scenarios you would be able to mix in *components* of a worker into your own worker class - but this may be too soon to discuss.
 
 Declaring a queue is simply done with `from_queue`. What you won't see here is that Sneakers will be smart enough to namespace your environment to this. For example under the `development` environment your queue will really be `downloads_development` on RabbitMQ. You can always opt-out or opt-in to this, and it's detected automatically from your existing `RACK_ENV`.
 
