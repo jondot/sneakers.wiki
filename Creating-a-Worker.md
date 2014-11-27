@@ -40,6 +40,17 @@ You can signal back what you've decided to do about a specific work item.
 * `requeue!` - sends the item back to the top of the queue. Good for timeout failures and temporary failures. This is also a dangerous primitive to use (can create an endless loop) so only use if you're certain that it will eventually resolve.
 * `reject!` - special feedback that indicates the message should move to a different queue or dead-letter-box.
 
+Please mind that you have to return this signal from `work` method. Either make it a last line of `work` method or use explicit return statement. This will **not work**:
+
+```ruby
+# DO NOT do it
+def work(raw_event)
+  Event.create!(JSON.parse(raw_event))
+  ack! # this is not returned from method
+  logger.info "Good job"
+end
+```
+
 #### Concerns
 
 * Logging - assume `logger` exists within your `work` body.
