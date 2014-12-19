@@ -30,7 +30,7 @@ By now you are probably wondering how to handle production.
 * [[Metrics]], what does it mean with Sneakers
 * [[Message handling semantics]], the defaults in Sneakers and how to replace them if you want
 * [[Messaging pitfalls]] and crazy things you should know that might happen, regardless of you using Sneakers or not
-
+* [[Handling different workloads]] with multiple worker groups
 
 ### Technicals
 
