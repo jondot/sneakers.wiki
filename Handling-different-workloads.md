@@ -1,4 +1,4 @@
-_This feature contributed by @jcalvert. What follows is use case and description._
+_This feature [contributed by @jcalvert](https://github.com/jondot/sneakers/pull/85). What follows is use case and description._
 
 
 In some cases where processes are managed through something like runit and environment variables through Chef configurations, it can be more convenient to have one master process managing several different worker pools. 
