@@ -9,7 +9,7 @@ Sneakers will not lock you into a message structure, and it will not magically h
 
 ## Performance
 
-Not only you are not locked-in to how a message looks - you're also not locked to a format. You can push a JSON serialized object, custom text serialized object, binary, msgpack, protocolbuffers, or what have you.
+Not only are you not locked-in to how a message looks - you're also not locked to a format. You can push a JSON serialized object, custom text serialized object, binary, msgpack, protocolbuffers, or what have you.
 
 You can also pick the best serialization format that performs best to your workload.
 
