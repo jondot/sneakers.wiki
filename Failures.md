@@ -1,5 +1,5 @@
 
-Background processing calls a special treatment for failures.
+Background processing calls for special treatment for failures.
 
 * A background job should have limits. Limited resources, limited time, etc.
 * A background job should be able to be: retried, dismissed, acknowledged, rejected.
