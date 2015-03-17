@@ -30,7 +30,13 @@ Given that `perfix` and `postfix` are yours to set at the `statsd` level unrelat
 * `NullMetrics` - good when you don't really want metrics, or are doing it custom on your own in the worker body
 * `StatsdMetrics` - production use with Statsd
 * `NewrelicMetrics` - production use with [NewRelic](http://newrelic.com), contributed by @arielze 
-* `LogMetrics` - useful to see metrics as they happen as part of logging
-* Stackdriver (http://stackdriver.com) https://github.com/jondot/sneakers/issues/21
+* `LoggingMetrics` - useful to see metrics as they happen as part of logging.
+* `Stackdriver` - (http://stackdriver.com) https://github.com/jondot/sneakers/issues/21
 
+## LoggingMetrics configuration example
 
+```ruby
+require 'sneakers/metrics/logging_metrics'
+Sneakers.configure  metrics: Sneakers::Metrics::LoggingMetrics.new,
+                    other: 'configuration options'
+```
