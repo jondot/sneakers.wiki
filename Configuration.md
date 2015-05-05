@@ -52,7 +52,7 @@ Specify a global configuration for all workers.
     :env => ENV['RACK_ENV'],      # Environment
     :durable => true,             # Is queue durable?
     :ack => true,                 # Must we acknowledge?
-    :heartbeat_interval => 2,     # Keep a good connection with broker
+    :heartbeat => 2,              # Keep a good connection with broker
     :exchange => 'sneakers',      # AMQP exchange
     :hooks => {}                  # prefork/postfork hooks
 ```
@@ -76,7 +76,7 @@ class ProfilingWorker
              :prefetch => 50,
              :timeout_job_after => 1,
              :exchange => 'dummy',
-             :heartbeat_interval => 5
+             :heartbeat => 5
   def work(msg)
     ack!
   end
