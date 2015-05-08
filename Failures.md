@@ -51,7 +51,7 @@ Sneakers.configure :handler => ExponentialRetry
 
 ## Handling Jobs
 
-Within your `#work` method, you can actually handle job control by just calling `#ack!`, `#nack!` or `#reject!`.
+Within your `#work` method, you can actually handle job control by just calling `#ack!`, `#requeue!` or `#reject!`.
 Timeouts and errors will be called internally by the worker if they occur.
 
 
