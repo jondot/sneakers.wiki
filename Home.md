@@ -23,7 +23,7 @@ You can either go and explore [[https://github.com/jondot/sneakers/wiki/_pages]]
 
 By now you are probably wondering how to handle production.
 
-* [[Failures]] will prepare you to the cruel world of background jobs
+* [[Failures]] and [[Retry]] will prepare you to the cruel world of background jobs
 * [[How To: Running a stand-alone worker]] shows a modular architecture for your workers, using Foreman
 * [[How To: Rails Background Jobs]] for those of you wanting to integrate into Rails, or
 * [[How To: Sinatra Background Jobs]] for Sinatra people.
