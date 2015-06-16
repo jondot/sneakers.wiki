@@ -15,4 +15,8 @@ You can also pick the best serialization format that performs best to your workl
 
 
 
-This page originated from an issue discussion https://github.com/jondot/sneakers/issues/6
+This page originated from the following issue discussions
+
+* https://github.com/jondot/sneakers/issues/6
+* https://github.com/jondot/sneakers/issues/137
+
