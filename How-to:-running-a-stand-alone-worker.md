@@ -87,7 +87,7 @@ require 'statsd-ruby'
 
 statsd = Statsd.new(ENV['STATSD_HOST'], 9125)
 
-Sneakers.configure( :amqp => ENV['AMQP_URL'], :daemonize => false, :log => STDOUT, :metrics => Sneakers::Metrics::StatsdMetrics.new(statsd))
+Sneakers.configure(:amqp => ENV['AMQP_URL'], :daemonize => false, :log => STDOUT, :metrics => Sneakers::Metrics::StatsdMetrics.new(statsd))
 Sneakers.logger.level = Logger::INFO
 
 r = Sneakers::Runner.new([ Myworker ])
