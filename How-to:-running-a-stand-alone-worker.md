@@ -77,7 +77,7 @@ Setup, configuration and running should be in your binary - `bin/myworker`:
 ```ruby
 #!/usr/bin/env ruby
 require 'bundler/setup'
-root = File.expand_path('../lib',File.dirname(__FILE__))
+root = File.expand_path('../lib', File.dirname(__FILE__))
 $: << root
 require 'myworker'
 require 'sneakers/runner'
