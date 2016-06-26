@@ -62,6 +62,7 @@ Specify a global configuration for all workers.
     :heartbeat => 2,              # Keep a good connection with broker
     :exchange => 'sneakers',      # AMQP exchange
     :hooks => {}                  # prefork/postfork hooks
+    :start_worker_delay => 10     # Delay between thread startup  
 ```
 
 ## Local (per-worker)
