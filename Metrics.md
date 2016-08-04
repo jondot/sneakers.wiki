@@ -22,7 +22,7 @@ So for a worker called LogProcessor, in a StatsD provider, a metric would look l
 prefix.work.LogProcessor.started.postfix
 ```
 
-Given that `perfix` and `postfix` are yours to set at the `statsd` level unrelated to Sneakers. I like to have `[environment][product]` as prefix and `[hostname]` as postfix.
+Given that `prefix` and `postfix` are yours to set at the `statsd` level unrelated to Sneakers. I like to have `[environment][product]` as prefix and `[hostname]` as postfix.
 
 ## Types of Built In Metrics Providers
 
