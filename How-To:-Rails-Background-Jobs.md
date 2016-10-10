@@ -15,14 +15,6 @@ Which will pull useful tasks for you.
 rake sneakers:run       # Start work (set $WORKERS=Klass1,Klass2)
 ```
 
-## Workers folder
-
-Make rails aware of your worker folder. We'll set this in `app/workers`.
-```ruby
-# config/application.rb
-config.autoload_paths += %W(#{Rails.root}/app/workers)
-```
-
 ## Global configuration
 
 Next, let's give you a place to configure global parameters for Sneakers; often this is all you'll do, or better, you won't need it and just use the default configuration.
