@@ -1,4 +1,4 @@
-Sneakers provides auto-scaling capabilities that consists of dynamically adding or removing processes (unix processes) from the process supervisor, similar to how its done with Unicorn.
+Sneakers provides auto-scaling capabilities that consists of dynamically adding or removing processes (unix processes) from the process supervisor, similar to how it's done with Unicorn.
 
 `this feature may be removed if underused to keep codebase simple`
 
