@@ -2,6 +2,8 @@
 
 #Example inspired by Sidekiq.fake testing mode
 
+This example uses two helper modules for json (un-)marshalling and monkey patches them to give a interface similar to Sidekiq.fake.
+
 spec/support/sneakers_helpers.rb
 ```
 
@@ -58,6 +60,37 @@ RSpec.configure do |config|
 
   config.before(:each) do
     Sneakers::Testing.clear_all
+  end
+end
+
+```
+
+
+worker_additions.rb (not technically part of mocking)
+```
+module WorkerAdditions
+  def work(message)
+    data = JSON.parse(message, :symbolize_names => true)
+    ActiveRecord::Base.connection_pool.with_connection do
+      consume(data[:payload])
+    end
+    ack!
+  end
+
+  def publish(payload, opts)
+    json = JSON.generate(payload: payload)
+    super(json, opts)
+  end
+end
+```
+
+queue_publisher.rb
+```
+module QueuePublisher
+  extend self
+  def publish(payload, routing)
+    json = JSON.generate(payload: payload)
+    Sneakers.publish(json, routing)
   end
 end
 
