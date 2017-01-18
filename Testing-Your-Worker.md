@@ -67,7 +67,7 @@ end
 
 
 worker_additions.rb (not technically part of mocking)
-`include WorkerAdditions` in actual workers after `include Sneakers::Worker 
+`include WorkerAdditions` in actual workers after `include Sneakers::Worker`
 ```
 module WorkerAdditions
   def work(message)
