@@ -5,7 +5,7 @@
 This example uses two helper modules for json (un-)marshalling and monkey patches them to give a interface similar to Sidekiq.fake.
 
 spec/support/sneakers_helpers.rb
-```
+```ruby
 
 module Sneakers
   module Testing
@@ -68,7 +68,7 @@ end
 
 worker_additions.rb (not technically part of mocking)
 `include WorkerAdditions` in actual workers after `include Sneakers::Worker`
-```
+```ruby
 module WorkerAdditions
   def work(message)
     data = JSON.parse(message, :symbolize_names => true)
@@ -86,7 +86,7 @@ end
 ```
 
 queue_publisher.rb
-```
+```ruby
 module QueuePublisher
   extend self
   def publish(payload, routing)
