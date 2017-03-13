@@ -14,6 +14,7 @@ module YourApp
     config.active_job.queue_adapter = :sneakers
   end
 end
+```
 
 In your `Rakefile`, add this:
 
