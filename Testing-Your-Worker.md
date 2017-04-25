@@ -1,6 +1,6 @@
 # Testing
 
-# Example inspired by Sidekiq.fake testing mode
+## Example inspired by Sidekiq.fake testing mode
 
 This example uses two helper modules for json (un-)marshalling and monkey patches them to give a interface similar to Sidekiq.fake.
 
