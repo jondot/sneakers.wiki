@@ -10,7 +10,7 @@ http://www.rabbitmq.com/management.html
 
 The management UI is very powerful. You can inspect the performance, exchanges, connections and channels (very important if you're serious about performance) and of course queue contents and messages.
 
-![Overview of management plugin](http://www.rabbitmq.com/img/management/overview.png)
+![Overview of management plugin](http://i.imgur.com/HDVqGIW.png)
 
 
 ## Pick your fight
