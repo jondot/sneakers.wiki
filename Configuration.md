@@ -12,7 +12,8 @@ Sneakers.configure :key => value, :otherkey => othervalue
 All of the following keys are available, for convenience divided into 2 categories: `daemon` and `worker`. The defaults are pretty good so feel free to just leave as-is.
 
 
-### AMQP
+### RabbitMQ Connections
+
 Connection configuration is made through `Sneakers.configure`. Here is the default config:
 
 ```ruby
@@ -23,6 +24,17 @@ Sneakers.configure  :heartbeat => 2,
                     :exchange_type => :direct
                     # more configuration options...
 ```
+
+By default each worker will open its own connection to RabbitMQ. With a larger number
+of workers this is suboptimal.
+
+It is possible to make Sneakers use a provided [Bunny](http://rubybunny.info) connection:
+
+```
+Sneakers.configure :connection => Bunny.new(…)
+```
+
+this connection will be shared by all workers.
 
 
 ### Enable Logging
