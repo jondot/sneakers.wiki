@@ -44,7 +44,7 @@ You can set the level of the logger with:
 ```ruby
 Sneakers.logger.level = Logger::INFO
 ```
-This need to be used after `Sneakers.configure`
+This needs to be used after `Sneakers.configure`
 
 ### Daemon
 
