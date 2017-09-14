@@ -113,12 +113,12 @@ For this to happen we need a `sneakers.conf.rb` file that looks like this:
 workers 2
 
 before_fork do
-  Sneakers::logger.info " ** im before-fork'en ** "
+  Sneakers::logger.info "I'm in a child process!"
 end
 
 
 after_fork do
-  Sneakers::logger.info " !! im after forke'n !! "
+  Sneakers::logger.info " I'm in a child process!"
 end
 ```
 
