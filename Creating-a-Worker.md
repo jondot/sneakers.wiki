@@ -51,6 +51,16 @@ def work(raw_event)
 end
 ```
 
+```ruby
+# DO NOT do it
+def work(raw_event)
+  Event.create!(JSON.parse(raw_event))
+  logger.info "Good job"
+ensure
+  ack! # this is not returned from method
+end
+```
+
 #### Concerns
 
 * Logging - assume `logger` exists within your `work` body.
