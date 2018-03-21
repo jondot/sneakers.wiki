@@ -46,6 +46,14 @@ Sneakers.logger.level = Logger::INFO
 ```
 This needs to be used after `Sneakers.configure`
 
+### Error Reporter
+
+You may edit the error reporters to notify about any exception inside the workers in a custom way. by default there is `Sneakers::ErrorReporter::DefaultLogger` that just logs error to `Sneakers.logger`. For example, to add another one to notify Honeybadger either:
+
+```ruby
+Sneakers.error_reporters << proc { |exception, _worker, context_hash| Honeybadger.notify(exception, context_hash) }
+```
+
 ### Daemon
 
 Controls how the Sneakers daemon behaves.
