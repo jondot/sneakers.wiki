@@ -48,7 +48,7 @@ This needs to be used after `Sneakers.configure`
 
 ### Error Reporter
 
-You may edit the error reporters to notify about any exception inside the workers in a custom way. by default there is `Sneakers::ErrorReporter::DefaultLogger` that just logs error to `Sneakers.logger`. For example, to add another one to notify Honeybadger either:
+You may edit the error reporters to notify about any exception inside the workers in a custom way. by default there is [`Sneakers::ErrorReporter::DefaultLogger`](https://github.com/jondot/sneakers/blob/master/lib/sneakers/error_reporter.rb) just logs error with `Sneakers.logger` help. For example, to add another one to notify Honeybadger either adjust config the next way:
 
 ```ruby
 Sneakers.error_reporters << proc { |exception, _worker, context_hash| Honeybadger.notify(exception, context_hash) }
