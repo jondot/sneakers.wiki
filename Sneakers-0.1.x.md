@@ -13,7 +13,7 @@ These are the breaking changes:
 
 ### Keeping the environmental queue name
 
-Sneakers `0.0.7` introduced a concept of an environmental queue, that is, a queue name that chances according to the current environment. For example:
+Sneakers `0.0.7` introduced a concept of an environmental queue, that is, a queue name that changes according to the current environment. For example:
 
 ```
 logs_development # in dev
