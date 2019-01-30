@@ -4,3 +4,4 @@ I'll hold a list of SaaS providers for RabbitMQ, anyone knowing or wanting to of
 
 * [https://addons.heroku.com/rabbitmq-bigwig](https://addons.heroku.com/rabbitmq-bigwig)
 * [http://www.cloudamqp.com/](http://www.cloudamqp.com/)
+* [Stackhero](https://www.stackhero.io/services/rabbitmq)
