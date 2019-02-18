@@ -17,7 +17,7 @@ All of the following keys are available, for convenience divided into 2 categori
 Connection configuration is made through `Sneakers.configure`. Here is the default config:
 
 ```ruby
-Sneakers.configure  :heartbeat => 2,
+Sneakers.configure  :heartbeat => 30,
                     :amqp => 'amqp://guest:guest@localhost:5672',
                     :vhost => '/',
                     :exchange => 'sneakers',
