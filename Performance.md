@@ -11,7 +11,7 @@ Further, if you do not need (2), for long-running background jobs, there's reall
 
 ## The silly microbenchmark
 
-While I can't really enumerate all of the possible use cases out there, mixing up I/O and CPU, I can specify the simplest, most bare bones microbenchmark there is in a spirit similar to the [Computer Language Benchmark](http://benchmarksgame.alioth.debian.org/). To me, this kind of benchmark is simply a gut feeling of the plumbing of the framework. The next step is to set up a full fledged POC and use case benchmark.
+While I can't really enumerate all of the possible use cases out there, mixing up I/O and CPU, I can specify the simplest, most bare bones microbenchmark there is in a spirit similar to the [Computer Language Benchmark](https://benchmarksgame-team.pages.debian.net/benchmarksgame/index.html). To me, this kind of benchmark is simply a gut feeling of the plumbing of the framework. The next step is to set up a full fledged POC and use case benchmark.
 
 
 Just as you can't conclude what language to use by those benchmarks, you can't conclude which background framework to use by my microbenchmark - you should test your own use case as it may behave differently.
