@@ -81,7 +81,7 @@ Specify a global configuration for all workers.
     :ack => true,                 # Must we acknowledge?
     :heartbeat => 2,              # Keep a good connection with broker
     :exchange => 'sneakers',      # AMQP exchange
-    :hooks => {}                  # prefork/postfork hooks
+    :hooks => {}                  # before_fork/after_fork hooks
     :start_worker_delay => 10     # Delay between thread startup  
 ```
 
