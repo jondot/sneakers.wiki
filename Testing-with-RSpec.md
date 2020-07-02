@@ -5,7 +5,7 @@ Shared RSpec context to enable inline jobs execution:
 
 shared_context 'sneakers_publish_inline' do
   let(:sneakers_worker_classes) do
-    # Load all worker classes (adjust if you don't use Rails).
+    # Load all worker classes (adjust if not Rails).
     Dir[Rails.root.join('app', 'workers', '**', '*.rb')].each { |f| require f }
     ObjectSpace.each_object(Class).select { |c| c.included_modules.include? Sneakers::Worker }
   end
