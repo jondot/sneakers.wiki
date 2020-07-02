@@ -1,3 +1,5 @@
+### Inline jobs execution
+
 Shared RSpec context to enable inline jobs execution:
 
 ```ruby
