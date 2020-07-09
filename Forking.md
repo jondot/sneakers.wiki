@@ -37,9 +37,14 @@ So if it always forks, where can you define logic that needs to run in the child
 This part is not well documented (if you blinked while reading, you may have missed it), but if you look at the configuration docs, you'll notice a [worker configuration](https://github.com/jondot/sneakers/wiki/Configuration#workers) called "hooks".  The available sub-options are `before_fork` and `after_fork`:
 
 ```ruby
+Sneakers.configure ...
+  hooks: {
+    before_fork: ...
+    after_fork: ...
+  }
 ```
 
-  So if you need to close and reestablish a Mongo connection, for instance, you might do something like this:
+Each of them accepts a proc as values, so if you need to close and re-establish a MongoId connection, you might do something like this:
 
 ```ruby
   hooks: {
