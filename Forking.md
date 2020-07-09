@@ -34,4 +34,23 @@ With `workers: 1`, you'll *still* get a single forked process. When you're using
 
 So if it always forks, where can you define logic that needs to run in the child process (e.g. to re-establish a database connection)?
 
-TBD
+This part is not well documented (if you blinked while reading, you may have missed it), but if you look at the configuration docs, you'll notice a [worker configuration](https://github.com/jondot/sneakers/wiki/Configuration#workers) called "hooks".  The available sub-options are `before_fork` and `after_fork`:
+
+```ruby
+```
+
+  So if you need to close and reestablish a Mongo connection, for instance, you might do something like this:
+
+```ruby
+  hooks: {
+    before_fork: lambda do
+      Mongoid.disconnect_clients
+    end,
+    after_fork: lambda do
+      Mongoid::Clients.clients.each do |_name, client|
+        client.close
+        client.reconnect
+      end
+    end
+  }
+```
