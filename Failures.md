@@ -44,7 +44,7 @@ A handler conforms to:
 
 (Versions prior to 2.10 also included special handling of timeouts as `#timeout`)
 
-And the [Oneshot](https://github.com/jondot/sneakers/blob/master/lib/sneakers/handlers/oneshot.rb) handler does nothing fancy:
+And the default [Oneshot](https://github.com/jondot/sneakers/blob/master/lib/sneakers/handlers/oneshot.rb) handler does nothing fancy:
 
 * `#acknowledge`: acknowledges the message
 * `#reject`: rejects the message (without requeuing, by default)
@@ -60,6 +60,6 @@ Sneakers.configure :handler => ExponentialRetry
 ## Handling Jobs
 
 Within your `#work` method, you can actually handle job control by just calling `#ack!`, `#requeue!` or `#reject!`.
-Timeouts and errors will be called internally by the worker if they occur.
+Raising an exception within a worker will call `#error` internally, and then re-raise the exception so it bubbles up to your top-level (or intermediate) exception handler.
 
 
