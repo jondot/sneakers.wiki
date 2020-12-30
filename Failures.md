@@ -9,7 +9,9 @@ Sneakers handles this in the following ways.
 
 ## Timeouts
 
-You can set a job timeout in seconds. This ensures a background job will always take bounded resources.
+*Built-in timeout functionality was removed in version 2.10 ([see #354](https://github.com/jondot/sneakers/pull/354))*
+
+In previous versions, you can set a job timeout like this:
 
 Sneakers-wide:
 
@@ -28,6 +30,7 @@ class ProfilingWorker
 ...
 ```
 
+In newer versions, you can just use ruby's [Timeout::timeout](https://ruby-doc.org/stdlib-2.5.1/libdoc/timeout/rdoc/Timeout.html) to raise your own timeout error! (don't forget to `require 'timeout'`)
 
 ## Job Handling Strategies
 
@@ -38,11 +41,16 @@ A handler conforms to:
 * Job is done - `#acknowledge`
 * Job failed (by design) - `#reject`
 * Job failed (exceptional error) - `#error`
-* Job timed out  - `#timeout`
 
-And the `Oneshot` handler does nothing fancy.
+(Versions prior to 2.10 also included special handling of timeouts as `#timeout`)
 
-You can implement your own handler (how about `ExponentialRetry` ?) by filling out the interface and plugging it via configuration like this:
+And the [Oneshot](https://github.com/jondot/sneakers/blob/master/lib/sneakers/handlers/oneshot.rb) handler does nothing fancy:
+
+* `#acknowledge`: acknowledges the message
+* `#reject`: rejects the message (without requeuing, by default)
+* `#error`: rejects the message (without requeuing, by default)
+
+You can implement your own handler (how about `ExponentialRetry`?) by filling out the interface and plugging it via configuration like this:
 
 ```ruby
 require 'mylib/handlers/exponential_retry'
