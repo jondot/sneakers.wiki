@@ -3,7 +3,7 @@ Retrying failed work items has 2 faces.
 1. Retry a task and keep the scope within the task (in memory)
 2. Retry a task and keep the scope outside (in queue)
 
-_note:_ this article due to https://github.com/jondot/sneakers/issues/129#issuecomment-101525527
+_note:_ this article was written due to https://github.com/jondot/sneakers/issues/129#issuecomment-101525527
 
 ## In Memory
 
@@ -24,7 +24,7 @@ See more here:
 
 ## In Queue
 
-Some exceptional cases are really exceptional. There exists some kind of tasks that once failed, will remain failed until a long time has passed (external API just throttled you), requires manual intervention (database has failed in a spectacular reason), and so on.
+Some exceptional cases are really exceptional. There exists some kind of tasks that once failed, will remain failed until a long time has passed (external API just throttled you), requires manual intervention (database has failed in a spectacular way), and so on.
 
 These cases cannot be solved with in-memory retries. More often than not, if you tried that, you would get a ton of processes, threads churning your systems endlessly. Hopelessly trying to make up failed jobs.
 
