@@ -28,10 +28,8 @@ Some exceptional cases are really exceptional. There exists some kind of tasks t
 
 These cases cannot be solved with in-memory retries. More often than not, if you tried that, you would get a ton of processes, threads churning your systems endlessly. Hopelessly trying to make up failed jobs.
 
-This is where Sneakers' retry module come in. It uses RabbitMQ's dead-letter exchange which is built for failed jobs specifically. Historically, other queuing solutions needed to "invent" this time and time again.
+This is where Sneakers' retry module comes in. It uses RabbitMQ's dead-letter exchange which is built for failed jobs specifically. Historically, other queuing solutions needed to "invent" this time and time again.
 
 See more:
 
 * Sneakers [max_retry](https://github.com/jondot/sneakers/blob/87b888f108b333a0ebb25bfd1a8c3e70487a7c26/lib/sneakers/handlers/maxretry.rb)
-
-
