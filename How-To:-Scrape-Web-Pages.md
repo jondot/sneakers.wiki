@@ -77,8 +77,8 @@ We also want to timeout super-fast; a timeout of 1 second means a thread can onl
 
 If you are thinking of adding a persistence layer here (for example, for saving the page titles),
 note that the fact that Sneakers opens up to so many threads and so many processes unless you opt
-in for connection sharing, it may case high contention for the data store client used.
-In case the data store client supports connection pooling and/or tuneable concurrency,
+in for connection sharing, it may cause high contention for the data store client used.
+In case the data store client supports connection pooling and/or tune-able concurrency,
 those may need adjusting to match the concurrency level used by Sneakers.
 
 Finding suitable values is often a matter of trial and error.
