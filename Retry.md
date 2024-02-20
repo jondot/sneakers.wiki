@@ -19,7 +19,7 @@ Should not be any of your concern. This is a retry policy, that in the case of y
 
 See more here:
 
-* [Retry](https://github.com/lostisland/faraday/blob/master/lib/faraday/request/retry.rb) in Faraday
+* [Retry](https://github.com/lostisland/faraday-retry/blob/main/lib/faraday/retry/middleware.rb) in Faraday
 * A popular retry interval/policy called [exponential backoff](http://en.wikipedia.org/wiki/Exponential_backoff)
 
 ## In Queue
